@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rare Earth Elements</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><h1>🔬 Rare Earth Elements / दुर्लभ मृदा तत्व</h1>
+<div><select id="lang"><option value="en">English</option><option value="hi">हिंदी</option></select>
+<button id="speak">🔊 Speak / सुनें</button></div></header>
+<div class="grid" id="grid"></div>
+<div class="main">
+<div class="card"><h2 id="title"></h2><p>Colour / रंग: <span class="sw" id="sw"></span> <span id="colname"></span></p>
+<p id="info"></p><p id="uses"></p><p id="shells"></p>
+<div id="atom"></div><small>Drag or touch the atom to rotate. / परमाणु को छूकर घुमाएँ।</small></div>
+<div class="card"><h3>🌍 World / विश्व</h3><div id="wmap" class="map"></div>
+<h3>🇮🇳 India / भारत</h3><div id="imap" class="map"></div><p id="note"></p></div></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+<script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="script.js"></script>
+</body></html>
+.leaflet-container { background: #1a1d24 !important; }
+.leaflet-tile { outline: 1px solid transparent; }
